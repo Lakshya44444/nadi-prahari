@@ -1,0 +1,31 @@
+{
+  "params": 11107,
+  "train": 4701,
+  "val": 733,
+  "test": 665,
+  "test_recall": {
+    "noise": 1.0,
+    "debris_flow": 0.944,
+    "earthquake": 1.0
+  },
+  "test_false_alarm_rate": 0.0,
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      400,
+      0,
+      0
+    ],
+    [
+      12,
+      202,
+      0
+    ],
+    [
+      0,
+      0,
+      51
+    ]
+  ],
+  "logamp_mean": 2.699094533920288,
+  "logamp_std": 0.8046244382858276
+}

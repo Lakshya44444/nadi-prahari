@@ -1,0 +1,35 @@
+{
+  "params": 11107,
+  "fold_bn_max_abs_err": 2.078192585130978e-06,
+  "int8_weights_plus_int32_bias_kb": 11.0,
+  "macs_per_window": 1746880,
+  "peak_activation_kb_int8_est": 29.3,
+  "fp32_vs_int8_agreement": 0.9985,
+  "test_recall_fp32": {
+    "noise": 1.0,
+    "debris_flow": 0.944,
+    "earthquake": 1.0
+  },
+  "test_recall_int8": {
+    "noise": 1.0,
+    "debris_flow": 0.939,
+    "earthquake": 1.0
+  },
+  "confusion_int8": [
+    [
+      400,
+      0,
+      0
+    ],
+    [
+      13,
+      201,
+      0
+    ],
+    [
+      0,
+      0,
+      51
+    ]
+  ]
+}

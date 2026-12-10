@@ -32,6 +32,29 @@ Trained and tested on real seismic records from the Illgraben torrent, Switzerla
 
 An alert is raised when three consecutive 10 s updates give P(debris flow) > 0.8.
 
+### Full-day replay of the held-out day
+
+![Replay of 12 July 2014: ground motion (top) and debris-flow probability (bottom); red lines are alerts, the dotted line is the labelled onset](results/replay_2014-07-12.png)
+
+### Held-out test set and training
+
+<p>
+<img src="results/confusion_test.png" width="38%" alt="Confusion matrix on the held-out test set">
+<img src="results/training.png" width="60%" alt="Training loss and validation balanced accuracy per epoch">
+</p>
+
+## Files in `results/`
+
+| File | Content |
+|---|---|
+| `nadinet.pt` | Trained float model (PyTorch state dict) |
+| `summary.json` | Split sizes, test recall, confusion matrix, input normalisation |
+| `nadinet_int8_model.npy` | int8 model for `src/nadi_int8.py` |
+| `nadinet_int8.h` | int8 weights as C arrays for the ESP32 firmware |
+| `int8_report.json` | Size, compute, memory and float vs int8 comparison |
+| `replay_int8.json` | Held-out day scored every 10 s by the int8 model (feeds the dashboard) |
+| `*.png` | Figures above |
+
 ## Pipeline
 
 | Script | What it does |
