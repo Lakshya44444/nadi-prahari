@@ -1,0 +1,7 @@
+data/
+venv/
+pip_cache/
+tmp/
+__pycache__/
+*.mseed
+*.npz
